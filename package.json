@@ -26,11 +26,11 @@
   "module": "index.js",
   "types": "dist/index.d.ts",
   "files": [
-    "*.ts",
+    "index.ts",
     "dist"
   ],
   "scripts": {
-    "build": "bun build index.ts --outdir=dist",
+    "build": "bun build index.ts --outdir=dist && tsrs",
     "build:tsc": "tsrs",
     "dev:tsc": "tsrs -w",
     "prerelease": "bun run build && bun run test",
